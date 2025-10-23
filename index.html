@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✈️ 飞机大战 ✈️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="gameInfo">
+            <div id="score">得分: 0</div>
+            <div id="health">生命值: 3</div>
+        </div>
+        <canvas id="gameCanvas" width="480" height="640"></canvas>
+        <div id="gameOver" class="hidden">
+            <h2>游戏结束</h2>
+            <p>最终得分: <span id="finalScore">0</span></p>
+            <button id="restartBtn">重新开始</button>
+        </div>
+        <div id="startScreen">
+            <h1>✈️ 飞机大战 ✈️</h1>
+            <div class="instructions">
+                <h3>游戏说明</h3>
+                <ul>
+                    <li>使用 <strong>方向键</strong> 控制飞机移动</li>
+                    <li>按住 <strong>空格键</strong> 连续射击</li>
+                    <li>击落敌机 <strong>🛸</strong> 获得分数</li>
+                    <li>避免与敌机相撞</li>
+                    <li>保护好你的生命值!</li>
+                </ul>
+                
+                <h3>道具说明</h3>
+                <div class="powerup-info">
+                    <div class="powerup-item"><span>❤️</span> 增加生命值</div>
+                    <div class="powerup-item"><span>🔫</span> 散弹枪</div>
+                    <div class="powerup-item"><span>🛡️</span> 保护罩</div>
+                </div>
+            </div>
+            <button id="startBtn">开始游戏</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
